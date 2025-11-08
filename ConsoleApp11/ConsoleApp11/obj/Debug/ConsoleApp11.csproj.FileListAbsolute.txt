@@ -1,0 +1,14 @@
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\bin\Debug\ConsoleApp11.exe.config
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\bin\Debug\ConsoleApp11.exe
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\bin\Debug\ConsoleApp11.pdb
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\obj\Debug\ConsoleApp11.csproj.AssemblyReference.cache
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\obj\Debug\ConsoleApp11.csproj.CoreCompileInputs.cache
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\obj\Debug\ConsoleApp11.exe
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\obj\Debug\ConsoleApp11.pdb
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\bin\Debug\biblioteca.dll
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\bin\Debug\biblioteca.pdb
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\obj\Debug\ConsoleApp11.exe.config
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\obj\Debug\ConsoleA.C644F6D4.Up2Date
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\bin\Debug\musica\Sonido-para-evacuar.wav
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\obj\Debug\Interop.WMPLib.dll
+D:\praccticas c#\ConsoleApp11\ConsoleApp11\obj\Debug\ConsoleApp11.csproj.ResolveComReference.cache
